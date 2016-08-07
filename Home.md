@@ -6,6 +6,6 @@ BalTcalc stands for Balanced Ternary Calculator. it is a project to create a Bal
        
 there are varous math and logic functions, including addition, subtraction, conversion to and from decimal, multiplication and division, number inversion (negative to positive and vice versa), as well as various logic gates.      
          
-for more information read the FAQ:[[FAQ|FAQ]]
-
+for more information read the FAQ:[[FAQ|FAQ]]    
+also see: [[libbaltcalc.py function & usage reference|libbaltcalc.py-function-&-usage-reference]]    
 
