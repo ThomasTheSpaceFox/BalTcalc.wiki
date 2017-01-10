@@ -9,3 +9,5 @@ there are varous math and logic functions, including addition, subtraction, conv
 for more information read the FAQ:[[FAQ|FAQ]]    
 also see: [[libbaltcalc.py function & usage reference|libbaltcalc.py-function-&-usage-reference]]    
 
+note for contributors:    
+BalTcalc and supporting libraries should work with python 2.7+ and up, as well as python 3.x       
