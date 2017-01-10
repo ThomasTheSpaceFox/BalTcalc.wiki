@@ -1,4 +1,5 @@
 # overview
+libbaltcalc is a balanced ternary integer mathematics and logic library for the python programming language.
 ## notation
 this library uses what some may refer to as the "polarity notation"        
 where the positive digit is shown as `+`        
@@ -6,7 +7,7 @@ the negative digit is shown as `-`
 and zero is shown as `0`      
 ### notation order
 the order of the Balanced Ternary numbers in this library's functions are the same as in standard decimal notation. least significant digit on the right.          
-ie in the number:
+ie in the integer:
 `+00-`      
 `-` is the least significant digit while          
 `+` is the most significant digit. 
